@@ -1,0 +1,6 @@
+{
+  "name": "ClearWell",
+  "description": "Community water quality reporting and awareness portal for citizens to report drinking water issues, record water quality observations, and learn safe water practices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
